@@ -3,6 +3,9 @@
   python -m stx samples                 # create the fictional sample statements
   python -m stx demo                    # offline demo: simulated mistakes, no API key needed
   python -m stx extract samples/pdfs    # real run with Claude (needs ANTHROPIC_API_KEY)
+  python -m stx xero-login              # sign in to Xero (OAuth 2.0 + PKCE), list organisations
+  python -m stx xero-compare output/x.extracted.json --tenant-id ID --account 090
+                                        # does Xero hold exactly what the statement says?
 """
 from __future__ import annotations
 
@@ -71,6 +74,15 @@ def main(argv: list[str] | None = None) -> int:
     ext.add_argument("--max-pages", type=int, default=4, help="Pages sent per API call")
     ext.add_argument("--force", action="store_true", help="Write the Xero CSV even if checks fail")
 
+    xlogin = sub.add_parser("xero-login", help="Sign in to Xero in your browser and list organisations")
+    xlogin.add_argument("--redirect-uri", default=None)
+
+    xcmp = sub.add_parser("xero-compare", help="Compare an extracted statement with Xero bank transactions")
+    xcmp.add_argument("audit", type=Path, help="The <name>.extracted.json file written by 'extract'")
+    xcmp.add_argument("--tenant-id", required=True, help="Organisation ID shown by xero-login")
+    xcmp.add_argument("--account", default=None, help="Xero bank account code, name or AccountID")
+    xcmp.add_argument("--out", type=Path, default=ROOT / "output")
+
     args = parser.parse_args(argv)
 
     if args.command == "samples":
@@ -103,7 +115,43 @@ def main(argv: list[str] | None = None) -> int:
         except ExtractionError as exc:
             print(f"Error: {exc}", file=sys.stderr)
             return 1
+
+    if args.command in ("xero-login", "xero-compare"):
+        return xero_command(args)
     return 1
+
+
+def xero_command(args) -> int:
+    from . import xero_api as xa
+
+    load_dotenv()
+    client_id = os.getenv("XERO_CLIENT_ID")
+    if not client_id:
+        print("Error: XERO_CLIENT_ID is not set. Add it to .env (see README: 'Check against Xero').", file=sys.stderr)
+        return 1
+    redirect = getattr(args, "redirect_uri", None) or os.getenv("XERO_REDIRECT_URI") or xa.DEFAULT_REDIRECT_URI
+    try:
+        if args.command == "xero-login":
+            client = xa.login(client_id, redirect, os.getenv("XERO_SCOPES") or xa.DEFAULT_SCOPES)
+            print("\nSigned in. Organisations you can read:")
+            for org in client.connections():
+                print(f"  {org.get('tenantName')}   tenant id: {org.get('tenantId')}")
+            return 0
+
+        statement = xa.statement_from_audit(args.audit)
+        client = xa.XeroClient(client_id, xa.TokenStore().load(), redirect_uri=redirect)
+        start, end = xa.date_range_for(statement)
+        items = list(client.iter_bank_transactions(args.tenant_id, start, end))
+        in_xero = xa.to_transactions(items, account=args.account)
+        result = xa.compare(statement, in_xero)
+        print(f"Read {len(items)} Xero bank transactions ({client.calls} API calls) for {start:%d/%m/%Y} to {end:%d/%m/%Y}.")
+        print(xa.summarise(result))
+        report = xa.write_comparison_csv(result, args.out / f"{Path(args.audit).name.split('.')[0]}.xero-compare.csv")
+        print(f"Report: {report}")
+        return 0 if result.ok else 2
+    except xa.XeroError as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
 
 
 if __name__ == "__main__":

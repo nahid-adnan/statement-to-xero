@@ -52,7 +52,7 @@ python -m venv .venv
 pip install -r requirements.txt
 
 python -m stx demo              # offline demo with deliberately injected mistakes
-python -m pytest -q             # 23 tests, no internet needed
+python -m pytest -q             # 39 tests, no internet needed
 ```
 
 The demo uses three **fictional** statements in two different bank layouts (`samples/pdfs`). It replays the
@@ -79,6 +79,41 @@ python -m stx extract "path\to\statement.pdf" --model claude-sonnet-5-5
 
 Default model is `claude-haiku-5-5` (cheapest); change it with `--model` or `STX_MODEL` in `.env`.
 
+## Check against Xero (OAuth 2.0, pagination, rate limits)
+
+After a statement is imported, `xero-compare` answers the question an accountant actually asks:
+**does Xero now hold exactly what the bank statement says?** It reads the account's bank transactions from the
+Xero Accounting API and matches them to the statement line by line (exact amount, date within 3 days).
+
+```bash
+python -m stx xero-login                                   # opens Xero in your browser, lists organisations
+python -m stx xero-compare output/coral_coast_2026-07.extracted.json --tenant-id <id> --account 090
+```
+
+Example, using the July sample statement and simulated Xero data with one line left out:
+
+```
+Matched: 17   Missing in Xero: 1   Only in Xero: 0
+  MISSING IN XERO  03/07/2026     -1,053.72  ATO BPAY 551000123
+  Net value of statement lines not yet in Xero: -1,053.72
+```
+
+How the Xero connection is built (`stx/xero_api.py`):
+
+| Requirement | How it's handled |
+|---|---|
+| OAuth 2.0 | Authorisation code flow **with PKCE**, which Xero recommends for apps that can't keep a secret. No client secret exists to leak. `state` is checked to block forged redirects. |
+| Tokens | Access tokens last 30 minutes and are refreshed automatically a minute early. Xero rotates refresh tokens, so the new one is always saved. Tokens live in your home folder, not the project. |
+| Least privilege | Asks only for `accounting.banktransactions.read` (read-only), plus `offline_access` for refresh. |
+| Pagination | Follows Xero's `pagination.pageCount`, falling back to "stop at a short page" if it's absent. |
+| Rate limits | On HTTP 429 waits the server's `Retry-After` seconds; reads `X-MinLimit-Remaining` and eases off near Xero's 60-calls-a-minute limit; retries 5xx with backoff; refreshes once on 401. |
+| Errors | Anything else (e.g. 403) fails fast with a clear message instead of retrying blindly. |
+
+To try it for free with Xero's Demo Company: create an app at developer.xero.com (choose **Auth code with PKCE**,
+redirect URI `http://localhost:8080/callback`), put its client ID in `.env` as `XERO_CLIENT_ID`, then run `xero-login`.
+The Xero code is tested against a fake Xero server (`tests/test_xero_api.py`), including the browser sign-in
+round trip on localhost.
+
 ## Measuring accuracy
 
 `python eval/evaluate.py` runs the real extractor on the samples and scores it against the answer key
@@ -99,6 +134,7 @@ Reports are saved in `eval/results/`.
 | CSV withheld when checks fail | Bad numbers can't reach Xero by accident (`--force` exists for reviewers) |
 | Own retry loop with backoff + `retry-after` | Handles rate limits (429) and overloads without hammering the API |
 | Account numbers masked to last 4 digits in outputs | Data minimisation |
+| Xero access is read-only and uses PKCE | Least privilege; no client secret to manage |
 | Fictional sample data only | Safe to publish; no client data in this repo |
 
 ## Security and privacy
@@ -113,7 +149,9 @@ Reports are saved in `eval/results/`.
 - Scanned PDFs (images) are detected and skipped. OCR is not built in yet.
 - Tested on synthetic statements in two layouts, not on every Australian bank's format.
 - The checks prove the numbers are *consistent*, not that every description is perfect. That's why a human reviews.
-- Xero import is via CSV (Bank account → Import a Statement). There's no direct Xero API connection yet.
+- Importing into Xero stays a human step (CSV via Bank account → Import a Statement). The API is only used to *read*
+  and check, so nothing reaches the ledger without a person.
+- The Xero connection has been tested against a fake Xero server; run it against Xero's Demo Company to see it live.
 
 ## Next steps
 
@@ -128,7 +166,7 @@ Reports are saved in `eval/results/`.
 ## Project layout
 
 ```
-stx/            the package: pdf_text, llm, checks, export, pipeline, cli, simulate
+stx/            the package: pdf_text, llm, checks, export, pipeline, cli, simulate, xero_api
 samples/        generator for fictional statements + answer keys
 eval/           accuracy evaluation against the answer keys
 tests/          pytest suite (fake API server, no network)
