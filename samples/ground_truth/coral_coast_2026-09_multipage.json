@@ -1,0 +1,571 @@
+{
+  "account_name": "CASSOWARY CAFE PTY LTD (SAMPLE)",
+  "account_number": "8765 4321",
+  "period_start": "2026-09-01",
+  "period_end": "2026-09-30",
+  "opening_balance": "8733.90",
+  "closing_balance": "34507.98",
+  "transactions": [
+    {
+      "date": "2026-09-01",
+      "description": "XERO AU SUBSCRIPTION",
+      "amount": "-65.00",
+      "balance": "8668.90",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-01",
+      "description": "CARD SETTLEMENT",
+      "amount": "1276.87",
+      "balance": "9945.77",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-02",
+      "description": "TELSTRA BPAY 77120",
+      "amount": "-185.40",
+      "balance": "9760.37",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-02",
+      "description": "CARD SETTLEMENT",
+      "amount": "2359.20",
+      "balance": "12119.57",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-02",
+      "description": "DEPOSIT CLIENT INV-1028",
+      "amount": "4664.53",
+      "balance": "16784.10",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-03",
+      "description": "DEPOSIT CLIENT INV-1035",
+      "amount": "2714.00",
+      "balance": "19498.10",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-03",
+      "description": "ACCOUNT KEEPING FEE",
+      "amount": "-10.00",
+      "balance": "19488.10",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-03",
+      "description": "XERO AU SUBSCRIPTION",
+      "amount": "-65.00",
+      "balance": "19423.10",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-04",
+      "description": "SUPER CLEARING HOUSE",
+      "amount": "-647.88",
+      "balance": "18775.22",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-04",
+      "description": "DEPOSIT CLIENT INV-1063",
+      "amount": "489.78",
+      "balance": "19265.00",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-05",
+      "description": "MERCHANT FEES",
+      "amount": "-66.56",
+      "balance": "19198.44",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-05",
+      "description": "SUPER CLEARING HOUSE",
+      "amount": "-896.93",
+      "balance": "18301.51",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-06",
+      "description": "TELSTRA BPAY 77120",
+      "amount": "-175.87",
+      "balance": "18125.64",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-06",
+      "description": "ATO BPAY 551000123",
+      "amount": "-1433.74",
+      "balance": "16691.90",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-06",
+      "description": "SUPER CLEARING HOUSE",
+      "amount": "-519.57",
+      "balance": "16172.33",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-06",
+      "description": "MERCHANT FEES",
+      "amount": "-50.22",
+      "balance": "16122.11",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-07",
+      "description": "FUEL EARLVILLE 2231",
+      "amount": "-68.80",
+      "balance": "16053.31",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-07",
+      "description": "FUEL EARLVILLE 2231",
+      "amount": "-96.10",
+      "balance": "15957.21",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-07",
+      "description": "MERCHANT FEES",
+      "amount": "-60.50",
+      "balance": "15896.71",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-08",
+      "description": "MERCHANT FEES",
+      "amount": "-36.74",
+      "balance": "15859.97",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-08",
+      "description": "ATO BPAY 551000123",
+      "amount": "-1631.63",
+      "balance": "14228.34",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-09",
+      "description": "DEPOSIT CLIENT INV-1147",
+      "amount": "1749.62",
+      "balance": "15977.96",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-09",
+      "description": "DEPOSIT CLIENT INV-1154",
+      "amount": "346.45",
+      "balance": "16324.41",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-09",
+      "description": "INSURANCE PREMIUM DD",
+      "amount": "-251.45",
+      "balance": "16072.96",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-10",
+      "description": "INSURANCE PREMIUM DD",
+      "amount": "-204.55",
+      "balance": "15868.41",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-11",
+      "description": "XERO AU SUBSCRIPTION",
+      "amount": "-65.00",
+      "balance": "15803.41",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-11",
+      "description": "EFTPOS SETTLEMENT",
+      "amount": "1042.29",
+      "balance": "16845.70",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-11",
+      "description": "ACCOUNT KEEPING FEE",
+      "amount": "-10.00",
+      "balance": "16835.70",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-12",
+      "description": "ERGON ENERGY BPAY",
+      "amount": "-507.84",
+      "balance": "16327.86",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-13",
+      "description": "BUNNINGS 6342 CAIRNS",
+      "amount": "-44.54",
+      "balance": "16283.32",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-13",
+      "description": "ERGON ENERGY BPAY",
+      "amount": "-323.07",
+      "balance": "15960.25",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-13",
+      "description": "DEPOSIT CLIENT INV-1217",
+      "amount": "3240.66",
+      "balance": "19200.91",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-14",
+      "description": "DEPOSIT CLIENT INV-1224",
+      "amount": "2463.18",
+      "balance": "21664.09",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-14",
+      "description": "PLUMBING SUPPLIES WHOLESALE",
+      "amount": "-1514.33",
+      "balance": "20149.76",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-15",
+      "description": "FUEL EARLVILLE 2231",
+      "amount": "-82.80",
+      "balance": "20066.96",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-15",
+      "description": "PLUMBING SUPPLIES WHOLESALE",
+      "amount": "-433.04",
+      "balance": "19633.92",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-15",
+      "description": "TRANSFER FROM SAVINGS",
+      "amount": "3783.95",
+      "balance": "23417.87",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-17",
+      "description": "EFTPOS SETTLEMENT",
+      "amount": "399.41",
+      "balance": "23817.28",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-17",
+      "description": "INSURANCE PREMIUM DD",
+      "amount": "-239.58",
+      "balance": "23577.70",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-18",
+      "description": "ERGON ENERGY BPAY",
+      "amount": "-495.17",
+      "balance": "23082.53",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-19",
+      "description": "EFTPOS SETTLEMENT",
+      "amount": "760.52",
+      "balance": "23843.05",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-20",
+      "description": "PLUMBING SUPPLIES WHOLESALE",
+      "amount": "-1325.75",
+      "balance": "22517.30",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-20",
+      "description": "DEPOSIT CLIENT INV-1294",
+      "amount": "1027.88",
+      "balance": "23545.18",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-20",
+      "description": "BUNNINGS 6342 CAIRNS",
+      "amount": "-133.69",
+      "balance": "23411.49",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-22",
+      "description": "MERCHANT FEES",
+      "amount": "-49.88",
+      "balance": "23361.61",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-22",
+      "description": "ERGON ENERGY BPAY",
+      "amount": "-445.91",
+      "balance": "22915.70",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-23",
+      "description": "PLUMBING SUPPLIES WHOLESALE",
+      "amount": "-1340.78",
+      "balance": "21574.92",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-23",
+      "description": "BUNNINGS 6342 CAIRNS",
+      "amount": "-354.89",
+      "balance": "21220.03",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-23",
+      "description": "XERO AU SUBSCRIPTION",
+      "amount": "-65.00",
+      "balance": "21155.03",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-23",
+      "description": "ACCOUNT KEEPING FEE",
+      "amount": "-10.00",
+      "balance": "21145.03",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-24",
+      "description": "OFFICE SUPPLIES CAIRNS",
+      "amount": "-177.28",
+      "balance": "20967.75",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-24",
+      "description": "TELSTRA BPAY 77120",
+      "amount": "-161.49",
+      "balance": "20806.26",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-24",
+      "description": "TELSTRA BPAY 77120",
+      "amount": "-98.96",
+      "balance": "20707.30",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-24",
+      "description": "BUNNINGS 6342 CAIRNS",
+      "amount": "-301.78",
+      "balance": "20405.52",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-25",
+      "description": "BUNNINGS 6342 CAIRNS",
+      "amount": "-412.09",
+      "balance": "19993.43",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-25",
+      "description": "CARD SETTLEMENT",
+      "amount": "2321.09",
+      "balance": "22314.52",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-26",
+      "description": "EFTPOS SETTLEMENT",
+      "amount": "1682.74",
+      "balance": "23997.26",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-26",
+      "description": "DEPOSIT CLIENT INV-1399",
+      "amount": "3274.10",
+      "balance": "27271.36",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-26",
+      "description": "XERO AU SUBSCRIPTION",
+      "amount": "-65.00",
+      "balance": "27206.36",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-28",
+      "description": "DEPOSIT CLIENT INV-1413",
+      "amount": "3248.42",
+      "balance": "30454.78",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-28",
+      "description": "DEPOSIT CLIENT INV-1420",
+      "amount": "368.72",
+      "balance": "30823.50",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-29",
+      "description": "ACCOUNT KEEPING FEE",
+      "amount": "-10.00",
+      "balance": "30813.50",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-29",
+      "description": "DEPOSIT CLIENT INV-1434",
+      "amount": "1882.47",
+      "balance": "32695.97",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-29",
+      "description": "BUNNINGS 6342 CAIRNS",
+      "amount": "-286.35",
+      "balance": "32409.62",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-29",
+      "description": "ERGON ENERGY BPAY",
+      "amount": "-629.84",
+      "balance": "31779.78",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-29",
+      "description": "ERGON ENERGY BPAY",
+      "amount": "-255.68",
+      "balance": "31524.10",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-30",
+      "description": "ATO BPAY 551000123",
+      "amount": "-2389.90",
+      "balance": "29134.20",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-30",
+      "description": "CARD SETTLEMENT",
+      "amount": "550.18",
+      "balance": "29684.38",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-30",
+      "description": "DEPOSIT CLIENT INV-1476",
+      "amount": "4891.89",
+      "balance": "34576.27",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-09-30",
+      "description": "FUEL EARLVILLE 2231",
+      "amount": "-68.29",
+      "balance": "34507.98",
+      "reference": null,
+      "page": null
+    }
+  ],
+  "notes": []
+}

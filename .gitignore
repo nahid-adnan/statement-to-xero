@@ -1,0 +1,15 @@
+# secrets
+.env
+# outputs and real client data never go to GitHub
+output/
+output_demo/
+private/
+*.review.xlsx
+*.xero.csv
+*.extracted.json
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/

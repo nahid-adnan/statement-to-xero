@@ -1,0 +1,171 @@
+{
+  "account_name": "ATHERTON FEED & HAY (SAMPLE)",
+  "account_number": "88-776655",
+  "period_start": "2026-08-01",
+  "period_end": "2026-08-31",
+  "opening_balance": "4210.55",
+  "closing_balance": "16704.80",
+  "transactions": [
+    {
+      "date": "2026-08-01",
+      "description": "MERCHANT FEES",
+      "amount": "-28.96",
+      "balance": "4181.59",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-02",
+      "description": "CARD SETTLEMENT",
+      "amount": "2045.76",
+      "balance": "6227.35",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-03",
+      "description": "WAGES J CITIZEN",
+      "amount": "-1346.14",
+      "balance": "4881.21",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-05",
+      "description": "TRANSFER FROM SAVINGS",
+      "amount": "1388.67",
+      "balance": "6269.88",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-05",
+      "description": "XERO AU SUBSCRIPTION REF 21279",
+      "amount": "-65.00",
+      "balance": "6204.88",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-07",
+      "description": "OFFICE SUPPLIES CAIRNS REF 89523",
+      "amount": "-160.84",
+      "balance": "6044.04",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-07",
+      "description": "DEPOSIT CLIENT INV-1042 TXN ID 69803",
+      "amount": "2653.56",
+      "balance": "8697.60",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-08",
+      "description": "WAGES J CITIZEN",
+      "amount": "-1007.11",
+      "balance": "7690.49",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-08",
+      "description": "ERGON ENERGY BPAY",
+      "amount": "-278.07",
+      "balance": "7412.42",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-12",
+      "description": "FUEL EARLVILLE 2231",
+      "amount": "-116.17",
+      "balance": "7296.25",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-13",
+      "description": "ACCOUNT KEEPING FEE",
+      "amount": "-10.00",
+      "balance": "7286.25",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-13",
+      "description": "PLUMBING SUPPLIES WHOLESALE TXN ID 81425",
+      "amount": "-1282.32",
+      "balance": "6003.93",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-15",
+      "description": "CARD SETTLEMENT REF 44975",
+      "amount": "2388.18",
+      "balance": "8392.11",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-15",
+      "description": "TRANSFER FROM SAVINGS",
+      "amount": "2507.70",
+      "balance": "10899.81",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-16",
+      "description": "ERGON ENERGY BPAY TXN ID 13359",
+      "amount": "-492.70",
+      "balance": "10407.11",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-17",
+      "description": "CARD SETTLEMENT RECEIPT NO 54802",
+      "amount": "990.10",
+      "balance": "11397.21",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-21",
+      "description": "MERCHANT FEES RECEIPT NO 83924",
+      "amount": "-42.83",
+      "balance": "11354.38",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-23",
+      "description": "XERO AU SUBSCRIPTION TXN ID 22466",
+      "amount": "-65.00",
+      "balance": "11289.38",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-26",
+      "description": "DEPOSIT CLIENT INV-1126",
+      "amount": "4026.11",
+      "balance": "15315.49",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-08-31",
+      "description": "EFTPOS SETTLEMENT",
+      "amount": "1389.31",
+      "balance": "16704.80",
+      "reference": null,
+      "page": null
+    }
+  ],
+  "notes": []
+}

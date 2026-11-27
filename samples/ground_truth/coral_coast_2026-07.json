@@ -1,0 +1,155 @@
+{
+  "account_name": "REEFSIDE PLUMBING PTY LTD (SAMPLE)",
+  "account_number": "1234 5678",
+  "period_start": "2026-07-01",
+  "period_end": "2026-07-31",
+  "opening_balance": "12450.27",
+  "closing_balance": "8571.12",
+  "transactions": [
+    {
+      "date": "2026-07-02",
+      "description": "TELSTRA BPAY 77120",
+      "amount": "-113.07",
+      "balance": "12337.20",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-02",
+      "description": "BUNNINGS 6342 CAIRNS",
+      "amount": "-498.71",
+      "balance": "11838.49",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-02",
+      "description": "CARD SETTLEMENT",
+      "amount": "1750.44",
+      "balance": "13588.93",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-03",
+      "description": "BUNNINGS 6342 CAIRNS",
+      "amount": "-352.61",
+      "balance": "13236.32",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-03",
+      "description": "ATO BPAY 551000123",
+      "amount": "-1053.72",
+      "balance": "12182.60",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-04",
+      "description": "PLUMBING SUPPLIES WHOLESALE",
+      "amount": "-1075.64",
+      "balance": "11106.96",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-05",
+      "description": "MERCHANT FEES",
+      "amount": "-35.58",
+      "balance": "11071.38",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-07",
+      "description": "ERGON ENERGY BPAY",
+      "amount": "-254.31",
+      "balance": "10817.07",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-11",
+      "description": "ATO BPAY 551000123",
+      "amount": "-2128.91",
+      "balance": "8688.16",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-12",
+      "description": "TELSTRA BPAY 77120",
+      "amount": "-145.44",
+      "balance": "8542.72",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-13",
+      "description": "WAGES J CITIZEN",
+      "amount": "-1224.22",
+      "balance": "7318.50",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-17",
+      "description": "FUEL EARLVILLE 2231",
+      "amount": "-97.25",
+      "balance": "7221.25",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-18",
+      "description": "FUEL EARLVILLE 2231",
+      "amount": "-83.98",
+      "balance": "7137.27",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-19",
+      "description": "SUPER CLEARING HOUSE",
+      "amount": "-767.90",
+      "balance": "6369.37",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-21",
+      "description": "TRANSFER FROM SAVINGS",
+      "amount": "3100.79",
+      "balance": "9470.16",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-27",
+      "description": "SUPER CLEARING HOUSE",
+      "amount": "-569.30",
+      "balance": "8900.86",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-30",
+      "description": "TELSTRA BPAY 77120",
+      "amount": "-100.81",
+      "balance": "8800.05",
+      "reference": null,
+      "page": null
+    },
+    {
+      "date": "2026-07-31",
+      "description": "INSURANCE PREMIUM DD",
+      "amount": "-228.93",
+      "balance": "8571.12",
+      "reference": null,
+      "page": null
+    }
+  ],
+  "notes": []
+}
